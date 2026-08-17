@@ -303,23 +303,6 @@ body.no-hero .hamburger span,
   padding-top: 24px;
   border-top: 1px solid rgba(255,255,255,0.22);
 }
-.open-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  font-size: 0.92rem;
-  font-weight: 600;
-}
-.open-dot {
-  width: 9px; height: 9px;
-  border-radius: 50%;
-  background: #8bc98e;
-  box-shadow: 0 0 0 4px rgba(139,201,142,0.25);
-}
-.open-badge.closed .open-dot {
-  background: #cfc7bd;
-  box-shadow: 0 0 0 4px rgba(207,199,189,0.2);
-}
 .hero-meta .addr {
   font-size: 0.92rem;
   color: rgba(255,255,255,0.82);

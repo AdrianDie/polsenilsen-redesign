@@ -44,40 +44,6 @@
   track.innerHTML = build() + build();
 })();
 
-(function openStatus() {
-  const textEl = document.getElementById('openText');
-  const badgeEl = document.getElementById('openBadge');
-  if (!textEl || !badgeEl) return;
-
-  // Mon–Thu & Sun: 11:00–23:00. Fri–Sat: 10:00–03:30 (past midnight).
-  const schedule = {
-    0: { open: 11 * 60, close: 23 * 60 },
-    1: { open: 11 * 60, close: 23 * 60 },
-    2: { open: 11 * 60, close: 23 * 60 },
-    3: { open: 11 * 60, close: 23 * 60 },
-    4: { open: 11 * 60, close: 23 * 60 },
-    5: { open: 10 * 60, close: 27 * 60 + 30 },
-    6: { open: 10 * 60, close: 27 * 60 + 30 },
-  };
-
-  function isOpenNow(date) {
-    const day = date.getDay();
-    const minutes = date.getHours() * 60 + date.getMinutes();
-    const today = schedule[day];
-    if (minutes >= today.open && minutes < Math.min(today.close, 24 * 60)) return true;
-    const yesterday = schedule[(day + 6) % 7];
-    if (yesterday.close > 24 * 60) {
-      const spillover = yesterday.close - 24 * 60;
-      if (minutes < spillover) return true;
-    }
-    return false;
-  }
-
-  const open = isOpenNow(new Date());
-  badgeEl.classList.toggle('closed', !open);
-  textEl.textContent = open ? 'Åpent nå' : 'Stengt nå';
-})();
-
 (function highlightToday() {
   const rows = document.querySelectorAll('.hours-row[data-days]');
   if (!rows.length) return;
