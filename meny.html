@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meny — Pølsenilsen</title>
+<meta name="description" content="Hele menyen til Pølsenilsen: kebab, pølser, hamburgere, tallerkener og småretter. Priser og allergener.">
+<meta name="theme-color" content="#211f1e">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="no-hero">
+<a class="skip-link" href="#main">Hopp til innhold</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="container">
+    <a href="index.html" class="brand">
+      <img src="assets/logo-light.png" alt="Pølsenilsen" class="logo-light">
+      <img src="assets/logo-dark.png" alt="Pølsenilsen" class="logo-dark">
+    </a>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html#om-oss">Om oss</a></li>
+        <li><a href="meny.html">Meny</a></li>
+        <li><a href="index.html#anmeldelser">Anmeldelser</a></li>
+        <li><a href="index.html#kontakt">Kontakt</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <a href="tel:+4733465507" class="btn btn-primary nav-cta">Ring oss</a>
+      <button class="hamburger" id="openDrawer" aria-label="Åpne meny" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="scrim" id="scrim"></div>
+<aside class="mobile-drawer" id="mobileDrawer">
+  <div class="drawer-top">
+    <img src="assets/logo-dark.png" alt="Pølsenilsen" style="height:26px;">
+    <button class="drawer-close" id="closeDrawer" aria-label="Lukk meny">&times;</button>
+  </div>
+  <nav class="drawer-nav">
+    <a href="index.html#om-oss">Om oss</a>
+    <a href="meny.html">Meny</a>
+    <a href="index.html#anmeldelser">Anmeldelser</a>
+    <a href="index.html#kontakt">Kontakt</a>
+  </nav>
+  <div class="drawer-contact">
+    <a href="tel:+4733465507" class="btn btn-primary btn-block">Ring 33 46 55 07</a>
+    <a href="https://maps.app.goo.gl/Nyuq5UxLYTxWBSUZ9" target="_blank" rel="noopener" class="btn btn-outline btn-block">Finn veien</a>
+    <p class="muted">Torget 11, 3210 Sandefjord</p>
+  </div>
+</aside>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Meny</span>
+      <h1>Vår meny</h1>
+      <p>Kebab, pølser, hamburgere, tallerkener og småretter — alt tilberedt fersk på Torget.</p>
+      <div class="menu-note">
+        <strong>Priser:</strong> Alle priser er «ta med»-priser. Spise her: 5,- i tillegg. L = Liten, S = Stor.<br><br>
+        <strong>Allergener:</strong> 1. Bløtdyr · 2. Egg · 3. Fisk · 4. Hvetegluten · 5. Lupin · 6. Melk · 7. Nøtter · 8. Peanøtter · 9. Selleri · 10. Sennep · 11. Sesam · 12. Skalldyr · 13. Soya · 14. Sulfitt
+      </div>
+    </div>
+  </section>
+
+  <section class="menu-wrap">
+    <div class="container">
+      <div id="menuRoot"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img src="assets/logo-light.png" alt="Pølsenilsen">
+        <p>Gatekjøkken på Torget i Sandefjord. Kebab, burger og pølse — familiedrevet av familien Singh.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Snarveier</h4>
+        <ul>
+          <li><a href="index.html#om-oss">Om oss</a></li>
+          <li><a href="meny.html">Meny</a></li>
+          <li><a href="index.html#anmeldelser">Anmeldelser</a></li>
+          <li><a href="index.html#kontakt">Kontakt</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Kontakt</h4>
+        <ul>
+          <li><a href="https://maps.app.goo.gl/Nyuq5UxLYTxWBSUZ9" target="_blank" rel="noopener">Torget 11, 3210 Sandefjord</a></li>
+          <li><a href="tel:+4733465507">33 46 55 07</a></li>
+          <li><a href="mailto:post@polsenilsen.no">post@polsenilsen.no</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Pølsenilsen</span>
+      <span>Nettside levert av <a href="https://dmarketing.no" target="_blank" rel="noopener">Dietrichs Marketing</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="menu-data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

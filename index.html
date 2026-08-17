@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pølsenilsen — Gatekjøkken på Torget, Sandefjord</title>
+<meta name="description" content="Pølsenilsen er gatekjøkkenet midt på Torget i Sandefjord. Kebab, burgere og pølser, drevet av familien Singh.">
+<meta name="theme-color" content="#211f1e">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Hopp til innhold</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="container">
+    <a href="index.html" class="brand">
+      <img src="assets/logo-light.png" alt="Pølsenilsen" class="logo-light">
+      <img src="assets/logo-dark.png" alt="Pølsenilsen" class="logo-dark">
+    </a>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="#om-oss">Om oss</a></li>
+        <li><a href="#meny">Meny</a></li>
+        <li><a href="#anmeldelser">Anmeldelser</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <a href="tel:+4733465507" class="btn btn-primary nav-cta">Ring oss</a>
+      <button class="hamburger" id="openDrawer" aria-label="Åpne meny" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="scrim" id="scrim"></div>
+<aside class="mobile-drawer" id="mobileDrawer">
+  <div class="drawer-top">
+    <img src="assets/logo-dark.png" alt="Pølsenilsen" style="height:26px;">
+    <button class="drawer-close" id="closeDrawer" aria-label="Lukk meny">&times;</button>
+  </div>
+  <nav class="drawer-nav">
+    <a href="#om-oss">Om oss</a>
+    <a href="#meny">Meny</a>
+    <a href="#anmeldelser">Anmeldelser</a>
+    <a href="#kontakt">Kontakt</a>
+    <a href="meny.html">Hele menyen</a>
+  </nav>
+  <div class="drawer-contact">
+    <a href="tel:+4733465507" class="btn btn-primary btn-block">Ring 33 46 55 07</a>
+    <a href="https://maps.app.goo.gl/Nyuq5UxLYTxWBSUZ9" target="_blank" rel="noopener" class="btn btn-outline btn-block">Finn veien</a>
+    <p class="muted">Torget 11, 3210 Sandefjord</p>
+  </div>
+</aside>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="hero-media">
+      <img src="assets/hero-storefront.jpg" alt="Pølsenilsens gatekjøkken på Torget i Sandefjord, sett utenfra en solfylt dag" width="1600" height="900">
+    </div>
+    <div class="hero-content">
+      <div class="container">
+        <span class="eyebrow">Gatekjøkken · Torget, Sandefjord</span>
+        <h1>Kebab, burger og pølse — midt på Torget</h1>
+        <p class="hero-sub">Pølsenilsen er gatekjøkkenet i hjertet av Sandefjord, drevet av familien Singh. Perfekt tilberedt kebab, burgere og pølser, servert raskt.</p>
+        <div class="hero-ctas">
+          <a href="#meny" class="btn btn-primary">Se populære retter</a>
+          <a href="tel:+4733465507" class="btn btn-ghost-light">Ring 33 46 55 07</a>
+        </div>
+        <div class="hero-meta">
+          <span class="open-badge" id="openBadge"><span class="open-dot"></span><span id="openText">Sjekker åpningstid…</span></span>
+          <span class="addr">Torget 11, 3210 Sandefjord — <a href="https://maps.app.goo.gl/Nyuq5UxLYTxWBSUZ9" target="_blank" rel="noopener">finn veien</a></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip" aria-hidden="true">
+    <div class="strip-track" id="stripTrack"></div>
+  </div>
+
+  <section class="section" id="om-oss">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-media reveal">
+          <img src="assets/storefront-blossom.jpg" alt="Pølsenilsens kiosk på Torget, med kirsebærblomster i forgrunnen" loading="lazy">
+        </div>
+        <div class="about-text reveal">
+          <span class="eyebrow">Om oss</span>
+          <h2>Familiedrevet, midt på Torget</h2>
+          <p>Pølsenilsen i Sandefjord drives av familien Singh. Vi tilbyr stor variasjon av matretter og drikke — fra kebab og burgere til pølser og fish &amp; chips — alt tilberedt fersk.</p>
+          <p>Kom innom oss på Torget for en hyggelig opplevelse, enten du tar med eller setter deg ned.</p>
+          <ul class="feature-chips">
+            <li>Familiedrevet</li>
+            <li>Sentralt på Torget</li>
+            <li>Bredt utvalg</li>
+            <li>Åpent til sent</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-cream" id="meny">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Populære retter</span>
+        <h2>Noen av favorittene våre</h2>
+        <p>Et lite utvalg fra menyen — se hele menyen for alle retter, størrelser og allergener.</p>
+      </div>
+      <div class="dish-grid reveal">
+        <article class="dish-card">
+          <div class="dish-top"><h3>Kebab i pitabrød, stor</h3><span class="price">150,-</span></div>
+          <p>Servert i nybakt pitabrød.</p>
+        </article>
+        <article class="dish-card">
+          <div class="dish-top"><h3>Kyllingkebab i pitabrød, stor</h3><span class="price">155,-</span></div>
+          <p>Mør kyllingkebab i pitabrød.</p>
+        </article>
+        <article class="dish-card">
+          <div class="dish-top"><h3>Spesialburger</h3><span class="price">fra 125,-</span></div>
+          <p>Husets egen variant, tre størrelser.</p>
+        </article>
+        <article class="dish-card">
+          <div class="dish-top"><h3>Cheeseburger</h3><span class="price">fra 115,-</span></div>
+          <p>Klassiker med smeltet ost.</p>
+        </article>
+        <article class="dish-card">
+          <div class="dish-top"><h3>Fish &amp; chips</h3><span class="price">125,-</span></div>
+          <p>Sprø fisk med pommes frites.</p>
+        </article>
+        <article class="dish-card">
+          <div class="dish-top"><h3>Langwiener i brød/lompe</h3><span class="price">43,-</span></div>
+          <p>Den norske klassikeren.</p>
+        </article>
+      </div>
+      <div class="section-cta reveal">
+        <a href="meny.html" class="btn btn-outline">Se hele menyen →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="anmeldelser">
+    <div class="container">
+      <div class="section-head center reveal" style="margin-left:auto;margin-right:auto;">
+        <span class="eyebrow">Anmeldelser</span>
+        <h2>Dette sier folk om oss</h2>
+      </div>
+      <div class="review-grid reveal">
+        <article class="review-card">
+          <div class="stars">★★★★★</div>
+          <p class="quote">"Kebaben er nydelig, og tok 10 minutter."</p>
+          <p class="name">Stig Reviewer</p>
+        </article>
+        <article class="review-card">
+          <div class="stars">★★★★★</div>
+          <p class="quote">"Nilsen spesial, dobbel stappe med pølse. Eller alt annet av gatekjøkkenmat man kan tenke seg. God mat og hyggelig betjening. Disse folka kan kebab."</p>
+          <p class="name">Thomas Orerød</p>
+        </article>
+        <article class="review-card">
+          <div class="stars">★★★★★</div>
+          <p class="quote">"Utrolig rask service."</p>
+          <p class="name">Bjarte Roven</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-cream" id="kontakt">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Kontakt</span>
+        <h2>Finn oss på Torget</h2>
+      </div>
+      <div class="contact-grid reveal">
+        <div class="contact-card">
+          <h3>Kontaktinfo</h3>
+          <div class="contact-row">
+            <span class="label">Adresse</span>
+            <a href="https://maps.app.goo.gl/Nyuq5UxLYTxWBSUZ9" target="_blank" rel="noopener">Torget 11, 3210 Sandefjord</a>
+          </div>
+          <div class="contact-row">
+            <span class="label">Telefon</span>
+            <a href="tel:+4733465507">33 46 55 07</a>
+          </div>
+          <div class="contact-row">
+            <span class="label">E-post</span>
+            <a href="mailto:post@polsenilsen.no">post@polsenilsen.no</a>
+          </div>
+          <a href="https://maps.app.goo.gl/Nyuq5UxLYTxWBSUZ9" target="_blank" rel="noopener" class="btn btn-primary">Finn veien i Google Maps</a>
+        </div>
+        <div class="hours-card">
+          <h3>Åpningstider</h3>
+          <div class="hours-row" data-days="1,2,3,4"><span class="day">Mandag – Torsdag</span><span class="val">11:00 – 23:00</span></div>
+          <div class="hours-row" data-days="5,6"><span class="day">Fredag – Lørdag</span><span class="val">10:00 – 03:30</span></div>
+          <div class="hours-row" data-days="0"><span class="day">Søndag</span><span class="val">11:00 – 23:00</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img src="assets/logo-light.png" alt="Pølsenilsen">
+        <p>Gatekjøkken på Torget i Sandefjord. Kebab, burger og pølse — familiedrevet av familien Singh.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Snarveier</h4>
+        <ul>
+          <li><a href="#om-oss">Om oss</a></li>
+          <li><a href="meny.html">Meny</a></li>
+          <li><a href="#anmeldelser">Anmeldelser</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Kontakt</h4>
+        <ul>
+          <li><a href="https://maps.app.goo.gl/Nyuq5UxLYTxWBSUZ9" target="_blank" rel="noopener">Torget 11, 3210 Sandefjord</a></li>
+          <li><a href="tel:+4733465507">33 46 55 07</a></li>
+          <li><a href="mailto:post@polsenilsen.no">post@polsenilsen.no</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Pølsenilsen</span>
+      <span>Nettside levert av <a href="https://dmarketing.no" target="_blank" rel="noopener">Dietrichs Marketing</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
